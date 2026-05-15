@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Akshara-Deepa Tutor
 
 Akshara-Deepa Tutor is a native Android Kotlin MVP for offline SSLC self-study. It uses Jetpack Compose, Room, DataStore, Navigation Compose, and MVVM.
@@ -23,3 +24,7 @@ Open the folder in Android Studio, let Gradle sync, then run:
 ```
 
 If the first sync needs dependencies, allow Gradle to download from Google Maven, Maven Central, and Gradle Plugin Portal.
+=======
+# Akshara-Deepa-Tutor
+Akshara-Deepa Tutor 📚  An offline-first Android app for rural SSLC students. It turns the syllabus into a "Mission Map" with timed quizzes and Spider-Web analytics to track mastery.  Tech: Kotlin, MVVM, Room, MPAndroidChart. Goal: Bridge the digital divide with data-driven self-study—no internet required. 💡✨
+>>>>>>> 5ac96089ee122b40064b7da9fbd4f5d2b83c1faf
